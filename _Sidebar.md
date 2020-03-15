@@ -1,0 +1,1 @@
+![qrcode](https://raw.githubusercontent.com/jwma/jump-jump/master/qrcode.png)
