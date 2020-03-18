@@ -19,4 +19,4 @@
 ![更新短链接](https://raw.githubusercontent.com/jwma/jump-jump/master/shortlinkupdate.png)
 
 ### 短链接最近访问历史记录
-![短链接最近访问历史记录](https://raw.githubusercontent.com/jwma/jump-jump/master/shortlinkrequesthistory.png)
+![短链接最近访问历史记录](https://raw.githubusercontent.com/jwma/jump-jump/master/shotlinkrequesthistory.png.png)
