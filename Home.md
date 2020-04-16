@@ -7,16 +7,6 @@
 2. 任何想控制自己发送出去的链接的人（自媒体、一般创作者、推广营销人员等）；
 2. 需要生成更简洁的二维码时，可以先将长连接转换为短链接，使用短链接生成出来的二维码会更简洁。
 
-## 使用截图
-
-### 短链接列表
-![短链接列表](https://raw.githubusercontent.com/jwma/jump-jump/master/shortlinklist.png)
-
-### 添加短链接
-![添加短链接](https://raw.githubusercontent.com/jwma/jump-jump/master/shortlinkcreation.png)
-
-### 更新短链接
-![更新短链接](https://raw.githubusercontent.com/jwma/jump-jump/master/shortlinkupdate.png)
-
-### 短链接最近访问历史记录
-![短链接最近访问历史记录](https://raw.githubusercontent.com/jwma/jump-jump/master/shotlinkrequesthistory.png)
+## 快速体验
+1. 访问 j2.anmuji.com
+2. 使用访客账户登入，账户密码均为：guest
